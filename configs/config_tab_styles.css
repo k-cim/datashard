@@ -1,0 +1,45 @@
+/* === File: config_tab_styles.css ===
+   Version: 1.0
+   Date: 2025-08-01 23:17:00 UTC
+   Description: CSS pour styliser les widgets de CONFIG_TAB
+*/
+
+.entry-label {
+  font-weight: bold;
+  font-size: 1.1em;
+  padding-bottom: 4px;
+}
+
+.entry-field {
+  padding: 4px;
+  border-radius: 6px;
+}
+
+.checkbox-line {
+  padding: 6px 0;
+}
+
+.combo-line {
+  padding: 4px;
+}
+
+.spin-line {
+  padding: 4px;
+}
+
+.button-primary {
+  background: #4CAF50;
+  color: white;
+  border-radius: 6px;
+}
+
+.button-secondary {
+  background: #e0e0e0;
+  color: black;
+  border-radius: 6px;
+}
+
+.main-notebook {
+  padding: 12px;
+}
+

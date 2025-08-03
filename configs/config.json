@@ -1,0 +1,72 @@
+{
+  "project_name": "oaistatic",
+  "version": "1.4.0",
+  "author": "K-Cim",
+  "base_path": "~/Dev/documentation/oaistatic/",
+  "html_dir": "html/",
+  "log_dir": ".log/",
+  "cdn_dir": "cndddd",
+  "persistent_dir": "persistent/",
+  "external_dir": "external_assets/",
+  "output_suffix": "_mod.html",
+  "overwrite_existing": true,
+  "ask_before_overwrite": true,
+  "slugify_html_name": true,
+  "force_firefox_dir": false,
+  "default_encoding": "utf-8",
+  "default_mime": "application/octet-stream",
+  "download_timeout": 10,
+  "rewrite_links": true,
+  "rewrite_modes": {
+    "cdn": true,
+    "persistent": true,
+    "external": true
+  },
+  "log_level": "verbose",
+  "log_file_date_format": "%Y-%m-%d_%H-%M-%S",
+  "log_include_mime": true,
+  "log_include_index": true,
+  "log_index_file": "log_index.json",
+  "report_summary": true,
+  "default_behavior": {
+    "stdin_mode": false,
+    "stdout_mode": false,
+    "silent_mode": false,
+    "verbose_mode": true
+  },
+  "extensions_to_handle": [
+    ".js",
+    ".css",
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".gif",
+    ".svg",
+    ".webp",
+    ".woff",
+    ".woff2",
+    ".mp4",
+    ".mov",
+    ".mp3",
+    ".ico"
+  ],
+  "ignored_domains": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+  ],
+  "enable_local_copy": true,
+  "preserve_folder_structure": true,
+  "html_cleaner": {
+    "enabled": true,
+    "remove_ads": true,
+    "remove_tracking": true,
+    "remove_scripts": false,
+    "remove_comments": true,
+    "remove_empty_tags": false
+  },
+  "debug": {
+    "enable_timing": false,
+    "print_each_rewrite": false,
+    "max_files_to_process": 100
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "tabs": {
+    "paths": { "title": "Chemins" },
+    "behavior": { "title": "Comportement" },
+    "cleaner": { "title": "Nettoyage" }
+  },
+  "buttons": {
+    "sv": "Sauvegarder",
+    "reload": "Recharger",
+    "cancel": "Annuler"
+  },
+  "fields": {
+    "base_path": "Répertoire de base",
+    "html_dir": "Répertoire HTML",
+    "log_dir": "Répertoire Log",
+    "cdn_dir": "CDN Local",
+    "persistent_dir": "Persistant Local",
+    "external_dir": "Assets Externes",
+    "output_suffix": "Suffixe Fichier Sortie",
+    "log_index_file": "Fichier Index Log",
+    "default_encoding": "Encodage Par Défaut",
+    "default_mime": "MIME Par Défaut"
+  },
+  "behavior": {
+    "overwrite_existing": "Écraser fichiers existants",
+    "ask_before_overwrite": "Demander avant écrasement",
+    "slugify_html_name": "Nom HTML slugifié",
+    "force_firefox_dir": "Forcer dossier Firefox",
+    "rewrite_links": "Réécriture des liens",
+    "rewrite_modes": {
+      "cdn": "CDN Local",
+      "persistent": "Persistant",
+      "external": "Externe"
+    },
+    "log_include_mime": "Inclure MIME",
+    "log_include_index": "Inclure Index",
+    "report_summary": "Rapport de synthèse",
+    "log_level": "Niveau de log",
+    "download_timeout": "Timeout téléchargement (s)",
+    "default_behavior": {
+      "stdin_mode": "STDIN Mode",
+      "stdout_mode": "STDOUT Mode",
+      "silent_mode": "Mode Silencieux",
+      "verbose_mode": "Mode Verbeux"
+    }
+  },
+  "cleaner": {
+    "html_cleaner": {
+      "enabled": "Activer nettoyage HTML",
+      "remove_ads": "Supprimer publicités",
+      "remove_tracking": "Supprimer trackers",
+      "remove_scripts": "Supprimer scripts",
+      "remove_comments": "Supprimer commentaires",
+      "remove_empty_tags": "Supprimer balises vides"
+    }
+  },
+  "debug": {
+    "enable_timing": "Mesurer le temps",
+    "print_each_rewrite": "Afficher réécritures",
+    "max_files_to_process": "Fichiers max"
+  }
+}
+
